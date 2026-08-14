@@ -12,4 +12,5 @@ public interface ClienteMapper {
      List<Cliente> clientesDtoParaClientes(List<ClienteDto> dtos);
      List<ClienteDto> clientesParaClientesDto(List<Cliente> entity);
      ClienteDto toDto(Cliente entity);
+     Cliente toEntity(ClienteDto dto);
 }

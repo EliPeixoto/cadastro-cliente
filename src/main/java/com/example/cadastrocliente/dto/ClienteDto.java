@@ -1,12 +1,15 @@
 package com.example.cadastrocliente.dto;
 
-import java.time.LocalDateTime;
+import com.fasterxml.jackson.annotation.JsonFormat;
+
+import java.time.LocalDate;
 
 public record ClienteDto(
          String nome,
          String email,
          String cpf,
-         LocalDateTime dataNascimento
+         @JsonFormat(pattern = "dd/MM/yyyy")
+         LocalDate dataNascimento
 ) {
 
 }

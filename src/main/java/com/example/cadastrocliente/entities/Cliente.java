@@ -1,10 +1,10 @@
 package com.example.cadastrocliente.entities;
 
+import com.fasterxml.jackson.annotation.JsonFormat;
 import jakarta.persistence.*;
 import lombok.Data;
 
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 
 @Data
 @Table(name = "cliente")
@@ -18,5 +18,6 @@ public class Cliente {
     private String nome;
     private String email;
     private String cpf;
-    private LocalDateTime dataNascimento;
+    @JsonFormat(pattern = "dd/MM/yyyy")
+    private LocalDate dataNascimento;
 }
